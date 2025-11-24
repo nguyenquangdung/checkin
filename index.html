@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tổng hợp Buổi họp Chiến lược Supplier & Thị trường mới - Topas</title>
+
+  <style>
+    :root {
+      --topas-orange: #e67e22;
+      --topas-orange-soft: #fff7ec;
+      --topas-navy: #28166f;
+      --bg-light: #f5f5f5;
+      --text-main: #222222;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #ffffff;
+      color: var(--text-main);
+      line-height: 1.65;
+    }
+
+    /* ===== HEADER ===== */
+    .header {
+      background: var(--topas-navy);
+      padding: 22px 16px 18px;
+      text-align: center;
+      color: #ffffff;
+    }
+
+    .header-logo {
+      width: 140px;
+      max-width: 50%;
+      margin-bottom: 10px;
+    }
+
+    .header-title {
+      font-size: 21px;
+      margin: 4px 0 6px;
+      font-weight: 700;
+      color: #f9a13b;
+    }
+
+    .header-sub {
+      font-size: 14px;
+      opacity: 0.85;
+    }
+
+    .header-tag {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 4px 10px;
+      font-size: 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    /* ===== NAV / MỤC LỤC ===== */
+    .nav-box {
+      margin: 18px 16px 8px;
+      padding: 14px 14px 10px;
+      background: var(--topas-orange-soft);
+      border-radius: 8px;
+      border-left: 4px solid var(--topas-orange);
+    }
+
+    .nav-box h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--topas-orange);
+    }
+
+    .nav-box ul {
+      list-style: none;
+      padding-left: 0;
+      margin: 0;
+    }
+
+    .nav-box li {
+      margin: 4px 0;
+      font-size: 14px;
+    }
+
+    .nav-box a {
+      text-decoration: none;
+      color: var(--topas-navy);
+    }
+
+    .nav-box a:hover {
+      text-decoration: underline;
+    }
+
+    /* ===== CONTENT ===== */
+    .container {
+      padding: 4px 16px 40px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      font-size: 20px;
+      color: var(--topas-navy);
+      margin: 26px 0 10px;
+      padding-top: 8px;
+      border-top: 1px solid #eeeeee;
+    }
+
+    h3 {
+      font-size: 17px;
+      color: var(--topas-orange);
+      margin: 18px 0 8px;
+    }
+
+    h4 {
+      font-size: 16px;
+      color: var(--topas-navy);
+      margin: 14px 0 6px;
+    }
+
+    p {
+      margin: 6px 0 10px;
+      font-size: 15px;
+    }
+
+    ul {
+      margin: 4px 0 10px 18px;
+      padding-left: 0;
+    }
+
+    li {
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 2px 8px;
+      font-size: 11px;
+      border-radius: 999px;
+      background: #f0f0ff;
+      color: var(--topas-navy);
+      margin-left: 4px;
+    }
+
+    .highlight-box {
+      background: #fff5e9;
+      border-left: 4px solid var(--topas-orange);
+      padding: 10px 12px;
+      border-radius: 6px;
+      margin: 12px 0;
+      font-size: 14px;
+    }
+
+    .tagline {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #888;
+      margin-top: 4px;
+    }
+
+    .section-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #999;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    /* ===== FOOTER NAV ===== */
+    .footer-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 16px;
+      background: var(--bg-light);
+      border-top: 1px solid #e5e5e5;
+      font-size: 14px;
+    }
+
+    .footer-nav a {
+      text-decoration: none;
+      color: var(--topas-navy);
+      font-weight: 600;
+    }
+
+    /* ===== MOBILE ===== */
+    @media (max-width: 600px) {
+      .header-title {
+        font-size: 19px;
+      }
+      h2 {
+        font-size: 18px;
+      }
+      h3 {
+        font-size: 16px;
+      }
+      .container {
+        padding: 2px 14px 26px;
+      }
+      .footer-nav {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <!-- Nếu muốn hiện logo, đổi src thành file logo của sếp, ví dụ: logo-topas.png -->
+    <!-- <img src="logo-topas.png" class="header-logo" alt="Topas Logo" /> -->
+    <h1 class="header-title">Tổng hợp Buổi họp Chiến lược Supplier & Thị trường mới</h1>
+    <div class="header-sub">Review chuyến đi Trung Quốc · Supplier · US · Trung Đông · Cam</div>
+    <div class="header-tag">Bản tóm tắt dành cho nội bộ Topas</div>
+  </header>
+
+  <!-- ===== MỤC LỤC ===== -->
+  <nav class="nav-box">
+    <h3>Mục lục nội dung</h3>
+    <ul>
+      <li><a href="#section-1">I. Gặp gỡ & Đàm phán với Đối tác Cung ứng (Supplier)</a></li>
+      <li><a href="#section-2">II. Khám phá thị trường & Insight Sản phẩm (US / Yiwu / Trung Đông)</a></li>
+      <li><a href="#section-3">III. Thảo luận Chiến lược & Mô hình Kinh doanh</a></li>
+      <li><a href="#section-4">IV. Công nghệ, Vận hành & Nhân sự</a></li>
+      <li><a href="#section-5">V. Đánh giá & Lựa chọn Tiếp theo</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="container">
+
+    <!-- I. SUPPLIER -->
+    <section id="section-1">
+      <span class="section-label">Phần I</span>
+      <h2>I. Gặp gỡ & Đàm phán với Đối tác Cung ứng (Supplier)</h2>
+
+      <h3>A. Buổi gặp đầu tiên & Khu hội chợ</h3>
+      <p>Chuyến đi bắt đầu bằng buổi gặp tại khu hội chợ. Khu này không phù hợp nên team chuyển sang khu triển lãm để đánh giá quy mô và có thêm trải nghiệm. Từ khu triển lãm có thể gặp được đối tác nhưng chưa xử lý sâu các vấn đề, sau đó tiếp tục di chuyển qua một số khu chợ khác.</p>
+
+      <h3>B. Gặp gỡ đối tác Smai</h3>
+
+      <h4>1. Hồ sơ đối tác</h4>
+      <ul>
+        <li>Đội Smai là nhóm trẻ 9x (khoảng 1994).</li>
+        <li>Ba thành viên thân: <strong>Andy</strong>, <strong>Island</strong>, <strong>Alex (Sun Na)</strong>.</li>
+        <li><strong>Island</strong> như Tổng giám đốc, <strong>Alex</strong> là Phó giám đốc; cùng góp vốn & chia vai.</li>
+        <li>Một anh <strong>Andy</strong> khác chuyên hỗ trợ tài chính – tương tự vai trò anh Việt ở mình.</li>
+      </ul>
+
+      <h4>2. Sản phẩm & Vận hành</h4>
+      <p>Smai chủ yếu làm các sản phẩm khác trên nền tảng Alibaba, phụ trách mạnh phần vận hành.</p>
+
+      <h4>3. Quy mô & khả năng tùy chỉnh</h4>
+      <ul>
+        <li>Quy mô chưa quá lớn → linh hoạt, sẵn sàng đáp ứng hầu hết yêu cầu, kể cả sản lượng nhỏ.</li>
+        <li>Dẫn team đi xem các khu chợ, điểm tập trung, giải thích kỹ bài toán <strong>personalization / customization</strong>.</li>
+        <li>Mô hình: mình đưa thiết kế, họ đi nhặt phụ kiện / hàng phù hợp → giải được bài toán cá nhân hóa sản phẩm theo thiết kế của Topas.</li>
+      </ul>
+
+      <h4>4. Đàm phán về chi phí & luồng thanh toán</h4>
+      <p>Có 2 “mission” chính: (1) chi phí & yêu cầu vận hành (thời gian, chính sách), (2) luồng thanh toán.</p>
+
+      <h5>4.a. Chi phí thanh toán hiện tại</h5>
+      <ul>
+        <li>Thanh toán qua Alibaba 3: từ Tinh Tông sang bank của họ mất <strong>3%</strong>.</li>
+        <li>Thêm 1% phí đi từ Bông → tổng chi phí thanh toán khoảng <strong>4%</strong>.</li>
+      </ul>
+
+      <h5>4.b. Đề xuất tối ưu hóa (Wise / WorldFirst)</h5>
+      <ul>
+        <li>Đề xuất chuyển sang dùng <strong>WF (Wise / WorldFirst)</strong>.</li>
+        <li>Lo ngại từ phía Smai: quy định mới ở Trung Quốc về quản lý tiền ra vào bank cho hộ kinh doanh → sợ vấn đề thuế.</li>
+        <li>Sau khi chia sẻ case study & khả năng kết nối WF, họ đang trong giai đoạn tạo tài khoản.</li>
+        <li>Nếu dùng WF, phí rút từ ví ra chỉ còn <strong>0,3%</strong> → giảm mạnh từ 4% xuống 0,3%.</li>
+        <li>Trong giai đoạn đầu, bên mình hỗ trợ giá 0,3% để khuyến khích chuyển đổi.</li>
+      </ul>
+
+      <h5>4.c. Công nợ & 2 phase thanh toán</h5>
+      <ul>
+        <li>Sản lượng hiện tại của Topas nhỏ → không thể đàm phán điều kiện lớn ngay.</li>
+        <li><strong>Phase 1:</strong> thanh toán sau mỗi mốc khoảng <strong>2.000 USD</strong>.</li>
+        <li><strong>Phase 2 (sau 3 tháng):</strong> đánh giá lại, tiến tới mô hình công nợ <strong>50%</strong>:
+          <ul>
+            <li>Hàng chạy tháng 9 → đầu tháng 10 thanh toán 50% doanh số tháng 9.</li>
+            <li>Đầu tháng 11 thanh toán 50% của tháng 10 + 50% còn lại của tháng 9.</li>
+            <li>Luôn luôn gối đầu 50%.</li>
+          </ul>
+        </li>
+        <li>Smai đồng ý, điều kiện tiên quyết: <strong>phải có sản lượng.</strong></li>
+      </ul>
+
+      <h4>5. Vận hành & Logistics</h4>
+      <ul>
+        <li>Thời gian vận hành trung bình hiện tại: <strong>13,4 ngày</strong>.</li>
+        <li>Khó tối ưu mạnh thêm nếu kho vẫn ở Nghĩa Ô – luồng đi hiện tại:
+          <ul>
+            <li>Nghĩa Ô (Chiết Giang) → sân bay Quảng Châu / Thâm Quyến → Hong Kong → Mỹ.</li>
+          </ul>
+        </li>
+        <li>Để giảm ~2 ngày vận chuyển nội địa, Smai sẵn sàng mở kho tại <strong>Quảng Châu</strong> nếu sản lượng Topas đủ lớn.</li>
+      </ul>
+
+      <h4>6. Tâm thế & khó khăn của Smai</h4>
+      <ul>
+        <li>Tâm thế <strong>khởi nghiệp</strong>, nền tảng công nghệ tốt (xử lý yêu cầu nhanh).</li>
+        <li>Sẵn sàng cung cấp <strong>API</strong> để Topas đẩy đơn trực tiếp vào hệ thống vận chuyển.</li>
+        <li>Điểm nghẽn: thiếu <strong>tiềm lực tài chính</strong> để scale ngay (Island từng đầu tư 1 dự án dính kiện tụng, không thu được vốn quỹ).</li>
+        <li>Giai đoạn hiện tại: ưu tiên kiếm tiền & rút được tiền ra để nuôi doanh nghiệp.</li>
+      </ul>
+
+      <h3>C. Gặp gỡ đối tác Ông Hà (Seller lớn)</h3>
+
+      <h4>1. Hồ sơ đối tác</h4>
+      <ul>
+        <li>Kết nối qua chị Ngân.</li>
+        <li>Nhóm 3 người: 1 anh sinh năm 8x (88–89), 2 anh 9x (92, 94), làm việc như anh em thân thiết.</li>
+      </ul>
+
+      <h4>2. Mô hình kinh doanh</h4>
+      <ul>
+        <li>Là <strong>seller chuyên nghiệp</strong> trên các sàn: Kín Zin, Douyin, ST, Amazon…</li>
+        <li>Bán cả thị trường Trung Quốc và Mỹ.</li>
+        <li>Sản phẩm đa dạng, theo trend (thời trang, giày trẻ em, tập trung tệp mẹ & bé ở Mỹ).</li>
+        <li>Cách bán: đăng lên kênh có sẵn của sàn, vận hành như 1 seller tiêu chuẩn.</li>
+      </ul>
+
+      <h4>3. Lợi thế cạnh tranh & phân bổ rủi ro</h4>
+      <ul>
+        <li>Lợi thế mạnh về <strong>chuỗi cung ứng & giá nhập</strong>.</li>
+        <li>Không chịu rủi ro tồn kho: chỉ khi bán được mới yêu cầu supplier xuất hàng.</li>
+        <li>Hệ thống đánh giá sản phẩm tốt; rủi ro được đẩy về nhà cung cấp (bán không được thì supplier tự mang hàng về).</li>
+      </ul>
+
+      <h4>4. Vận hành & Logistics</h4>
+      <ul>
+        <li>Có <strong>kho trực tiếp tại Mỹ</strong>.</li>
+        <li>Vận chuyển bằng đường biển theo lô → chi phí thấp hơn vận chuyển lẻ:
+          <ul>
+            <li>Không tốn chi phí nội địa nhiều.</li>
+            <li>Giá vận chuyển theo tải rẻ hơn tính từng kg.</li>
+          </ul>
+        </li>
+        <li>Định hướng: tối ưu mọi loại chi phí để tăng lợi nhuận.</li>
+      </ul>
+
+      <h4>5. Khả năng hợp tác</h4>
+      <ul>
+        <li>Mở mọi hình thức: từ logistics đến vận hành sản phẩm.</li>
+        <li>Tuy nhiên, mô hình hiện tại <strong>thiên về sản phẩm basic</strong> vì mã hàng rất nhiều.</li>
+        <li>Với sản phẩm <strong>custom hóa sâu</strong>:
+          <ul>
+            <li>Họ chỉ đáp ứng kiểu nhặt linh kiện gửi cho khách tự gia công / tự xỏ.</li>
+            <li>Khó phù hợp với nhu cầu personalization đậm đặc của Topas, do sản lượng & số đơn rất lớn.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h4>6. Công nghệ & tư duy</h4>
+      <ul>
+        <li>Hệ thống CRM quản lý điều hành tinh gọn, mindset công nghệ, không làm kiểu truyền thống.</li>
+      </ul>
+
+      <h4>7. Mô hình ươm mầm (Incubation)</h4>
+      <p>Họ có mô hình công ty đầu tư cho sinh viên mới ra trường:</p>
+      <ul>
+        <li>Cung cấp sản phẩm & hệ thống, dạy kinh doanh.</li>
+        <li>Nếu bán tốt thì chia lợi tức 100% (không có lương cứng).</li>
+        <li>Set up sẵn văn phòng & nền tảng → giống mô hình <strong>seed / ươm mầm</strong> dựa trên hệ thống đã chuẩn hóa.</li>
+      </ul>
+
+      <h3>D. Gặp gỡ đối tác Ông Tạ</h3>
+
+      <h4>1. Thiết lập mối quan hệ</h4>
+      <ul>
+        <li>Ban đầu, Ông Tạ khá “chảnh”, không muốn mất thời gian.</li>
+        <li>Huy tiếp cận lại, sau khi chia sẻ, Ông Tạ chuyển trạng thái: <strong>tập trung 100% vào hợp tác kiếm tiền</strong>.</li>
+        <li>Tâm thế Topas: ban đầu là học hỏi / chia sẻ; tâm thế Ông Tạ: hợp tác để kiếm tiền.</li>
+      </ul>
+
+      <h4>2. Lợi thế của Topas trong mắt Ông Tạ</h4>
+      <ul>
+        <li>Topas có lợi thế về <strong>Internet & marketing</strong> – trong khi Trung Quốc bị chặn nhiều nền tảng, khó bán ra quốc tế.</li>
+        <li>Sau khi xem web & các chỉ số cơ bản, Ông Tạ đánh giá rất tốt.</li>
+      </ul>
+
+      <h4>3. Ba hướng hợp tác đề xuất</h4>
+      <ul>
+        <li><strong>Đầu tư dòng tiền:</strong> Topas đưa tiền để Ông Tạ kinh doanh, cam kết sinh lời.</li>
+        <li><strong>Dạy / Mentor:</strong> Thuê Ông Tạ cố vấn trong một khoảng thời gian (có fee).</li>
+        <li><strong>Liên doanh:</strong> Cùng mở công ty tại Trung Quốc hoặc Việt Nam, vận hành 1 nhóm hàng / sản phẩm, chia lợi nhuận theo cổ phần. Bên nào yếu thì Ông Tạ nhảy vào support.</li>
+      </ul>
+
+      <h4>4. Chiến lược thị trường US</h4>
+      <ul>
+        <li>Hiện tại Ông Tạ bán 100% trên <strong>Facebook</strong>, target tương lai là <strong>Shopify</strong>.</li>
+      </ul>
+
+      <h4>5. Triết lý kinh doanh & Marketing</h4>
+      <ul>
+        <li>Quan điểm: Topas đang tự bó mình vào 1 nhóm sản phẩm / ngành hàng.</li>
+        <li>Hướng đi đúng: <strong>cố định khách hàng</strong>, hiểu sâu nhu cầu, linh động sản phẩm để bán mọi thứ khách cần (ví dụ: khách chuyển nhà thì bán full đồ gia dụng liên quan).</li>
+        <li>Tức là cố định cách marketing, không cố định chủng loại sản phẩm.</li>
+      </ul>
+
+      <h4>6. Công thức Marketing 3 bước</h4>
+      <ol>
+        <li><strong>Tối ưu tỉ lệ click</strong> (mẫu quảng cáo).</li>
+        <li><strong>Tối ưu tỉ lệ chuyển đổi</strong> trên Shopify (land, trải nghiệm mua hàng).</li>
+        <li><strong>Tối ưu luồng vận hành</strong> (logistics, fulfillment, hậu mãi).</li>
+      </ol>
+
+      <h4>7. Data-driven & cách test sản phẩm</h4>
+      <ul>
+        <li>Ông Tạ rất <strong>data-driven</strong>, dùng số liệu để ra quyết định mọi dự án.</li>
+        <li>Question: thời gian test sản phẩm của Topas là 2 tháng, burn khoảng <strong>600.000 USD</strong> mà chưa ra kết quả rõ.</li>
+        <li>Công thức của Ông Tạ:
+          <ul>
+            <li>Chỉ giữ sản phẩm đạt tối thiểu <strong>25% lãi trên tổng vốn đầu tư</strong> (MKT + giá vốn + vận hành).</li>
+            <li>Thường Ông Tạ kỳ vọng <strong>60–75% lợi nhuận</strong> trên số tiền bỏ ra.</li>
+          </ul>
+        </li>
+        <li>Có hệ thống phân tích dùng <strong>AI</strong> (ví dụ: phân tích ngành theo dân số, lực bán).</li>
+      </ul>
+
+      <h4>8. Đánh giá & khó khăn khi hợp tác</h4>
+      <ul>
+        <li>Ông Tạ khá cảm xúc & quyết định nhanh, “bất chấp” → rủi ro nếu hợp tác dài hạn.</li>
+        <li>Câu hỏi lớn: <strong>động cơ thực sự</strong> khi Ông Tạ muốn hợp tác với Topas là gì?</li>
+        <li>Quan điểm của Ông Tạ: chỉ đầu tư cho doanh nghiệp đã ra nước ngoài, có trải nghiệm & chứng minh được kiếm tiền.</li>
+      </ul>
+    </section>
+
+    <!-- II. MARKET & INSIGHT -->
+    <section id="section-2">
+      <span class="section-label">Phần II</span>
+      <h2>II. Khám phá thị trường & Insight Sản phẩm (US / Yiwu / Trung Đông)</h2>
+
+      <h3>A. Khám phá khu cung cấp ở Thâm Quyến</h3>
+      <p>Team quay lại khu Thâm Quyến, tập trung mở mẫu cho thị trường Mỹ & khai thác insight.</p>
+
+      <h4>1. Insight thị trường US</h4>
+      <ul>
+        <li>Các supplier Trung không đầu tư sáng tạo sản phẩm chuyên cho US.</li>
+        <li>Người Mỹ thích <strong>đơn giản nhưng khoa trương</strong>:
+          <ul>
+            <li>Màu sắc rực rỡ, item to, hạt size 12–14 thay vì 8–10.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h4>2. Concept Luân xa (Chakra)</h4>
+      <ul>
+        <li>Không có cửa hàng nào chuyên bán US, nhưng có concept bán theo màu tương ứng <strong>7 Luân xa</strong>.</li>
+        <li>Mỗi luân xa gắn với 1 nhóm màu → là cơ sở để build <strong>ý tưởng sản phẩm & thông điệp</strong> (bán theo luân xa khách đang cần).</li>
+      </ul>
+
+      <h4>3. Sản phẩm Handmade / DIY</h4>
+      <p>Gặp anh Andy (Smai) bán phụ kiện móc quần áo & sản phẩm handmade:</p>
+      <ul>
+        <li>Andy gần như chỉ có <strong>1 khách hàng lớn</strong>, mỗi tuần đi 4–5 công hàng.</li>
+        <li>Khách đó là seller chuyên bán kit cho khách tự đan / tự móc / tự làm.</li>
+        <li><strong>Insight:</strong> người Mỹ rất thích hoạt động <strong>DIY</strong>.</li>
+      </ul>
+
+      <h4>4. Ý tưởng cá nhân hóa (Customization)</h4>
+      <ul>
+        <li><strong>Customization kit:</strong> thay vì Topas phải xỏ đúng từng vòng, có thể gửi bộ phụ kiện + dụng cụ để khách tự sâu / tự xỏ.</li>
+        <li><strong>Charm & tên:</strong> dùng charm khắc tên, hoặc ghép tên bằng nhiều hạt chữ cái để khách tự design.</li>
+      </ul>
+
+      <h4>5. Mindset 4 lớp cá nhân hóa (dựa trên web bán sách)</h4>
+      <ul>
+        <li><strong>Bên ngoài:</strong> gói / bao bì (khắc tên người nhận trên hộp / túi).</li>
+        <li><strong>Nội dung bên trong:</strong> cá nhân hóa ý nghĩa (theo luân xa, theo tên…).</li>
+        <li><strong>Tăng AOV:</strong> upsell chọn loại giấy / loại hộp / túi gấm… để tăng tiền trên 1 đơn.</li>
+        <li><strong>Gia công:</strong> khách tự gia công hay nhờ Topas làm → mỗi lựa chọn đều phải <strong>tính tiền trực tiếp trên web</strong>.</li>
+      </ul>
+
+      <h3>B. Ý tưởng Marketing từ Ông Tạ</h3>
+      <ul>
+        <li>Ông Tạ lấy video từ <strong>Douyin</strong> (sản phẩm đã hot ở Trung), mang sang US bán trên Shopify.</li>
+        <li>Ấn tượng với web Topas: tập trung 1 sản phẩm, làm đến kết quả → đem về áp dụng cho hệ sinh thái của ông.</li>
+        <li>Ông tự tin có hệ thống xây web & video quảng cáo xịn (video Douyin lung linh, hiệu ứng mạnh).</li>
+        <li>Hiện tại Topas đang bán bằng “nỗi đau / mong muốn” nhiều hơn kể chuyện → cần <strong>shift sang storytelling</strong> (người dùng giới thiệu cho người khác) để không bị bó buộc trong concept phong thủy.</li>
+      </ul>
+
+      <h3>C. Quan sát Yiwu & Xu hướng Trung Đông</h3>
+
+      <h4>1. Thị trường Yiwu (Nghĩa Ô)</h4>
+      <ul>
+        <li>Nghĩa Ô là trung tâm thương mại lớn, đủ mọi loại hàng (kể cả hàng fake loại 1).</li>
+        <li>Có mô hình affiliate / livestream:
+          <ul>
+            <li>Affiliate đến livestream, tự order & mix / xỏ sản phẩm cho khách.</li>
+            <li>Nghe nhiều tiếng Anh → bán sang châu Âu / Mỹ.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h4>2. Xu hướng dịch chuyển sang Trung Đông</h4>
+      <ul>
+        <li>Trung Quốc đang chuyển dòng sang <strong>Trung Đông (Saudi Arabia…)</strong>.</li>
+        <li>Lý do: ít cạnh tranh hơn, vận hành ổn hơn.</li>
+        <li>Nghĩa Ô hiện phục vụ thị trường Trung Đông rất lớn → cần đi theo <strong>dòng chảy</strong> này.</li>
+      </ul>
+
+      <h4>3. Thị trường Hồi giáo</h4>
+      <ul>
+        <li>Thị trường theo đạo Hồi → phải bán theo văn hóa & niềm tin Hồi giáo.</li>
+        <li>Nếu làm mô hình đa dạng sản phẩm tại Nghĩa Ô & bán theo cách người Trung Đông đang bán trên Facebook, cơ hội là rất lớn.</li>
+      </ul>
+    </section>
+
+    <!-- III. STRATEGY & BUSINESS MODEL -->
+    <section id="section-3">
+      <span class="section-label">Phần III</span>
+      <h2>III. Thảo luận Chiến lược & Mô hình Kinh doanh</h2>
+
+      <h3>A. Đánh giá hợp tác với Chị Ngân</h3>
+      <ul>
+        <li>Chuyến đi chưa khai thác hết giá trị của chị Ngân.</li>
+        <li>Mối quan hệ chưa thật sự “nóng”, nhịp đàm phán của chị khá chậm.</li>
+        <li>Chị tận dụng tốt tài nguyên: nhắn riêng với Ông Tạ / các team khác, làm thêm việc xúc tiến thương mại cho DN Việt.</li>
+        <li>Cảm giác: <strong>chị Ngân nhận được nhiều value hơn</strong> so với phần Topas nhận về.</li>
+      </ul>
+
+      <h3>B. Action Plan ngay sau chuyến đi</h3>
+      <ol>
+        <li>Chiều cùng ngày: ngồi lại <strong>đúc kết toàn bộ chuyến đi</strong>.</li>
+        <li>Xử lý các nhiệm vụ tiếp theo với supplier (step 2).</li>
+        <li>Đưa bài toán cho Ông Hà để so sánh các phương án:
+          <ul>
+            <li>Supplier US hiện tại.</li>
+            <li>Phương án stock hàng ở Mỹ.</li>
+          </ul>
+        </li>
+        <li>Phát triển <strong>sản phẩm custom</strong>:
+          <ul>
+            <li>Làm ra ít nhất 1 sản phẩm để triển khai Marketing ngay.</li>
+            <li>Định hướng có thể dựa trên concept Luân xa hoặc Cá nhân hóa.</li>
+          </ul>
+        </li>
+        <li>Đối với Ông Tạ: cần thống nhất quyết định để ông lên bài toán & thiết kế cách hợp tác tiếp.</li>
+      </ol>
+
+      <h3>C. Hợp tác với Ông Tạ & thay đổi Mindset Marketing</h3>
+      <ul>
+        <li>Mong muốn: khai thác triệt để <strong>công thức marketing</strong> của Ông Tạ:
+          <ul>
+            <li>Mở sang ngành hàng mới.</li>
+            <li>Cố định biến Marketing (cách chạy, cách test, câu chữ).</li>
+            <li>Dùng video Trung Quốc cho thị trường Mỹ.</li>
+          </ul>
+        </li>
+        <li>Định hình cơ chế: có thể mở <strong>dự án chung</strong> (pháp nhân không quá quan trọng), làm việc trực tiếp với team marketing của Ông Tạ (ở VN hoặc mình sang China).</li>
+        <li>Chi phí vận hành trong 1 số mô hình chỉ xấp xỉ chi phí test của 2 tháng vừa qua → cần cân nhắc.</li>
+        <li>Topas muốn <strong>trực tiếp tham gia bán hàng</strong>, không chỉ góp tiền:
+          <ul>
+            <li>Học cách marketing.</li>
+            <li>Học cách phân tích, lựa chọn sản phẩm & tiếp cận khách US.</li>
+          </ul>
+        </li>
+        <li>Cần hiểu rõ lợi ích của Ông Tạ:
+          <ul>
+            <li>Có thể cần đối tác có năng lực bán hàng & vận hành ngoài Trung Quốc.</li>
+            <li>Có thể gặp rào cản VPN khi bán sang US từ China.</li>
+            <li>Hoặc Topas chỉ là “vật thí nghiệm” test sản phẩm.</li>
+          </ul>
+        </li>
+        <li>Hiện tại, việc bán hàng của Topas mới dừng ở cộng đồng người Đông Nam Á tại Mỹ → <strong>chưa thực sự chạm người Mỹ bản địa</strong>.</li>
+        <li>Cần cân nhắc <strong>mở rộng ngành sản phẩm</strong>, không chỉ bó trong phong thủy / spiritual jewelry.</li>
+      </ul>
+
+      <div class="highlight-box">
+        <strong>Chiến lược phễu (IPS / Internet Power System):</strong><br/>
+        – Xây “cây thang sản phẩm” theo tầng (Tầng 1, Tầng 2, Tầng 3...) cho từng khách hàng.<br/>
+        – Mục tiêu: tăng LTV, tính được chi phí khách hàng & tối ưu lợi nhuận trên toàn hành trình.
+      </div>
+
+      <h3>D. Phát triển Cá nhân hóa (Customization)</h3>
+      <ul>
+        <li>Công nghệ hiện tại cho phép triển khai cá nhân hóa nhanh.</li>
+        <li>Đã brief cho team code, dự kiến chi phí khoảng <strong>3 triệu VND</strong> để build module.</li>
+        <li>Các biến số:
+          <ul>
+            <li>Loại dây.</li>
+            <li>Kích thước hạt.</li>
+            <li>4–6 hạt tùy chọn.</li>
+            <li>Charm / text / biểu tượng (Hồ ly, mắt Dzi...).</li>
+            <li>Màu chọn sẽ map sang chất liệu đá tương ứng concept Chakra.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h3>E. Mô hình kinh doanh mới: Digital Product (Ebook)</h3>
+      <p>Một hướng mới để thoát khỏi “khung cũ”, lean hơn nhưng vẫn đủ 3 yếu tố <strong>Ikigai</strong> (đam mê – năng lực – xã hội cần).</p>
+
+      <h4>1. Sản phẩm & khách hàng</h4>
+      <ul>
+        <li><strong>Ebook:</strong> về AI & workflow (Excel, CV, Email, Portfolio...).</li>
+        <li><strong>Khách hàng:</strong> dân văn phòng, người thích “sống ảo” (doanh nhân, phụ nữ), sinh viên chuẩn bị đi làm.</li>
+      </ul>
+
+      <h4>2. Phễu & cách bán</h4>
+      <ul>
+        <li>Ebook ~100 trang:
+          <ul>
+            <li>Phần 1: <strong>free</strong>.</li>
+            <li>Phần 2: <strong>trả phí 10 USD</strong> (mô hình freemium / giống web phim).</li>
+          </ul>
+        </li>
+        <li><strong>Viral traffic:</strong> nghiên cứu tệp TikTok (ví dụ Cam – đang yếu), dùng nội dung Việt / Douyin để viral, tự động hóa 90%.</li>
+        <li><strong>Paid traffic:</strong> chạy ads vào sản phẩm free (CPM thấp, dễ hút lead).</li>
+        <li>Tài sản lớn nhất: <strong>email list</strong> & community.</li>
+        <li>Sản phẩm trả phí sau một thời gian có thể convert thành free → đưa khách lên:
+          <ul>
+            <li>Web app đọc sách / SaaS thu phí tháng.</li>
+            <li>Nhiều sản phẩm digital khác cho dân văn phòng (report, data analysis, meeting notes...).</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h4>3. Ưu điểm</h4>
+      <ul>
+        <li>Dễ thành công, ít giới hạn sản phẩm / thị trường / cách làm.</li>
+        <li>Chi phí thấp, hiệu suất cao, khả năng scale lớn.</li>
+      </ul>
+
+      <h3>F. Tối ưu thị trường Cam (Campuchia)</h3>
+
+      <h4>1. Hiện trạng</h4>
+      <ul>
+        <li>Cam đang lỗ: <strong>-359 triệu VND</strong> tháng 10 trên doanh số <strong>3,4 tỷ</strong>.</li>
+      </ul>
+
+      <h4>2. Điểm then chốt cần giải</h4>
+      <ul>
+        <li><strong>Upsell / Cross-sell – tăng AOV:</strong>
+          <ul>
+            <li>Phải làm nghiêm túc IPS, upsell ngay trên đơn.</li>
+            <li>Ví dụ: bán kèm vòng chỉ đỏ giá rẻ → dự kiến tăng tỷ lệ chuyển khoản thêm ~7%.</li>
+          </ul>
+        </li>
+        <li><strong>Mở rộng marketing:</strong> thêm Facebook, TikTok, Google.</li>
+        <li><strong>Free traffic:</strong> dùng nội dung viral từ VN / Trung đăng sang Cam – thị trường còn “non”, free traffic dễ.</li>
+      </ul>
+
+      <h4>3. Mục tiêu</h4>
+      <ul>
+        <li>Đẩy doanh số Cam lên <strong>5–6 tỷ</strong>, xa hơn có thể <strong>10 tỷ</strong> để công ty “sống ngon”.</li>
+      </ul>
+
+      <h3>G. Mô hình Lean mới: Trung Đông / Yiwu</h3>
+      <p>Mô hình <strong>dropship siêu tinh gọn</strong>, bám trend Trung Quốc sang Trung Đông.</p>
+
+      <h4>1. Mục tiêu</h4>
+      <ul>
+        <li>Doanh số: <strong>5 triệu USD / năm</strong>.</li>
+        <li>Đội ngũ: <strong>&lt; 10 người</strong>.</li>
+      </ul>
+
+      <h4>2. Phân vai</h4>
+      <ul>
+        <li><strong>Việt Nam (Marketing Hub):</strong> chạy ads, sáng tạo & biến thể video.</li>
+        <li><strong>Trung Quốc (Supply Hub – Nghĩa Ô):</strong> supplier:
+          <ul>
+            <li>Research sản phẩm.</li>
+            <li>Cung cấp video, hình, mô tả & giá đã proven doanh số.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h4>3. Quy trình vận hành</h4>
+      <ul>
+        <li><strong>Research:</strong> yêu cầu supplier dùng tool để tìm keyword & bộ video hot nhất trên Douyin.</li>
+        <li><strong>Test:</strong> chạy test theo tiêu chuẩn:
+          <ul>
+            <li>Lợi nhuận &gt; <strong>25% trên vốn đầu tư</strong> (ví dụ 15.000 USD) → tiếp tục chạy.</li>
+            <li>Dưới ngưỡng → kill.</li>
+          </ul>
+        </li>
+        <li><strong>Fulfillment:</strong> drop-ship, không nhập tồn, không ôm vốn.</li>
+        <li>Dòng tiền xử lý qua <strong>ví Trung Quốc bản địa</strong>.</li>
+      </ul>
+
+      <h4>4. Lợi thế</h4>
+      <ul>
+        <li>Tận dụng được sức sáng tạo & hạ tầng media của người Trung.</li>
+        <li>Không bị giới hạn sản phẩm, chỉ giới hạn ngành hàng / vùng pháp lý.</li>
+        <li>Có thể tích lũy thêm email list & hệ thống IPS cho khách hàng.</li>
+      </ul>
+    </section>
+
+    <!-- IV. TECH, OPERATIONS & HR -->
+    <section id="section-4">
+      <span class="section-label">Phần IV</span>
+      <h2>IV. Công nghệ, Vận hành & Nhân sự</h2>
+
+      <h3>A. Yêu cầu Công nghệ (AI / Alomic)</h3>
+      <ul>
+        <li>Mô hình nào không gắn được <strong>AI</strong> thì hiệu suất sẽ thấp.</li>
+        <li>Cần kết hợp chặt giữa:
+          <ul>
+            <li>Người chuyên môn.</li>
+            <li>Alomic (nhóm công nghệ nội bộ).</li>
+          </ul>
+        </li>
+        <li>Order hiện tại của Alomic nhỏ, tính “đồ bài” nhiều → chỉ giải quyết vấn đề nhỏ lẻ.</li>
+        <li>Cần đưa nhân sự Alomic vào <strong>dự án có mục tiêu doanh số rõ</strong> (ví dụ 3 tháng), để buộc phải tìm giải pháp.</li>
+        <li>Ví dụ: dự án <strong>free traffic cho Cam</strong> có thể là 1 project công nghệ thuần.</li>
+      </ul>
+
+      <h3>B. Vấn đề Nhân sự Kế toán</h3>
+      <ul>
+        <li>Phòng kế toán hiệu suất thấp, mindset bảo thủ.</li>
+        <li>Nhiều người không tin vào công nghệ, cho rằng hệ thống “hay lỗi”.</li>
+        <li>Công việc hiện tại mang tính <strong>thủ công</strong>, ít chất xám → hoàn toàn có thể thay thế bằng:
+          <ul>
+            <li>Automation.</li>
+            <li>Interns / nhân sự Gen Z có tư duy số & công nghệ.</li>
+          </ul>
+        </li>
+        <li>Kế hoạch sau Tết: cải tổ mạnh, có thể thay toàn đội hiện tại.</li>
+      </ul>
+
+      <h3>C. Chiến lược Bản địa hóa Nghiên cứu (Local Research)</h3>
+      <ul>
+        <li>Nghiên cứu thị trường nước ngoài chuẩn cần <strong>trở thành người bản địa</strong> trên hệ thống.</li>
+        <li>Giải pháp:
+          <ul>
+            <li>Mua 1 máy tính, gửi sang nước cần nghiên cứu (ví dụ Cam).</li>
+            <li>Dùng WiFi & số điện thoại bản địa để lập / vận hành account.</li>
+            <li>Quản lý từ VN qua Unview nhưng 100% hành vi là bản địa.</li>
+          </ul>
+        </li>
+        <li>Khi đó TikTok / platform sẽ:
+          <ul>
+            <li>Nhận location bản địa.</li>
+            <li>Đẩy newsfeed chuẩn thị trường đó.</li>
+          </ul>
+        </li>
+        <li>Cách này tốt hơn hẳn việc xài VPN.</li>
+      </ul>
+
+      <h3>D. Logistics & cam kết với GS Fulfillment</h3>
+      <p>Đàm phán với GS Fulfillment để thống nhất 3 giá trị chính:</p>
+      <ul>
+        <li><strong>Vận hành:</strong> commit thời gian sản xuất & giao hàng đến khách.</li>
+        <li><strong>Credit:</strong> hiện được công nợ khoảng <strong>20.000 USD</strong>.</li>
+        <li><strong>ID / API:</strong> cung cấp API kết nối.</li>
+      </ul>
+      <p>Đổi lại, Topas cam kết:</p>
+      <ul>
+        <li>Số lượng đơn hàng:
+          <ul>
+            <li>200 đơn/ngày → công nợ ~50.000 USD.</li>
+            <li>500 đơn/ngày → công nợ 100.000–200.000 USD.</li>
+          </ul>
+        </li>
+        <li>Phối hợp mở kho (sát cảng hoặc sát Mỹ).</li>
+      </ul>
+      <p>Tinh thần: <strong>đồng hành win–win, doanh nghiệp cùng lên cùng xuống.</strong></p>
+
+      <h3>E. Thay đổi Mindset Nhân sự & Đào tạo</h3>
+      <div class="highlight-box">
+        <strong>AI Barrier cho nhân sự:</strong> Sau 30 ngày phải qua bài test AI cơ bản (research, phân tích, viết văn bản). Không đạt thì out.
+      </div>
+      <ul>
+        <li>Kế hoạch đào tạo 100 ngày cho toàn team.</li>
+        <li>Cấp quản lý / chuyên viên cần biết:
+          <ul>
+            <li>Làm bot.</li>
+            <li>Thiết kế workflow automation.</li>
+          </ul>
+        </li>
+        <li>Cần nhân sự:
+          <ul>
+            <li>Mạnh về công nghệ.</li>
+            <li>Yêu công nghệ & chịu khó làm / follow.</li>
+          </ul>
+        </li>
+        <li>Mục tiêu tối ưu: doanh nghiệp có thể đạt <strong>5 triệu USD</strong> chỉ với <strong>5 người</strong>, thu nhập cao, vận hành nhẹ.</li>
+        <li>Quan sát từ Trung Quốc: văn hóa làm việc “bất chấp thời gian”, nhắn lúc nào trả lời lúc đó.</li>
+      </ul>
+    </section>
+
+    <!-- V. DECISIONS & NEXT STEPS -->
+    <section id="section-5">
+      <span class="section-label">Phần V</span>
+      <h2>V. Đánh giá & Lựa chọn Tiếp theo</h2>
+
+      <h3>A. Lựa chọn Mô hình Kinh doanh</h3>
+      <ul>
+        <li>Cần chọn mô hình <strong>lean</strong>, ra tiền nhanh:
+          <ul>
+            <li>Digital product (ebook, SaaS).</li>
+            <li>Affiliate / dropship.</li>
+          </ul>
+        </li>
+        <li>Có nhiều hướng mở phễu:
+          <ul>
+            <li>IPS (Internet Power System).</li>
+            <li>Cá nhân hóa (Customization).</li>
+            <li>Dùng video Douyin.</li>
+          </ul>
+        </li>
+        <li>Nếu chuyển sang ngành mới (gia dụng, thời trang...) theo mô hình Yiwu / Trung Đông thì không bị bó trong nền tảng cũ.</li>
+      </ul>
+
+      <h3>B. Nhân sự cho mô hình mới</h3>
+      <ul>
+        <li>Cần lắp đúng người:
+          <ul>
+            <li><strong>Tuấn Anh:</strong> thiên về kỹ thuật, chi tiết, có thể tự làm nhiều thứ mà không cần chờ team.</li>
+            <li><strong>Mai:</strong> phù hợp làm research / thu thập video Douyin / sản phẩm mới.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h3>C. Quyết định chiến lược tương lai theo thị trường</h3>
+
+      <h4>1. Campuchia (Cam)</h4>
+      <ul>
+        <li>Tập trung tối ưu:
+          <ul>
+            <li>AOV (upsell / cross-sell).</li>
+            <li>Free traffic.</li>
+          </ul>
+        </li>
+        <li>Mở cơ hội để <strong>Anh Tú</strong> làm chủ thị trường nếu muốn.</li>
+      </ul>
+
+      <h4>2. Mỹ (US)</h4>
+      <ul>
+        <li>Giữ cách chạy cũ của Quý, miễn là còn hiệu quả → <strong>không đập đi làm lại</strong> khi phễu vẫn sống.</li>
+        <li>Triển khai personalization / IPS cho Hương:
+          <ul>
+            <li>Giới hạn ngân sách page traffic.</li>
+            <li>Đẩy mạnh free traffic.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h4>3. Mô hình Yiwu / Trung Đông</h4>
+      <ul>
+        <li>Lắp người test mô hình dropship lean bám trend Trung Đông.</li>
+        <li>Nếu thành công → là một hướng mới để scale mạnh, không bị giới hạn trong spiritual jewelry.</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER NAV ===== -->
+  <footer class="footer-nav">
+    <span>© Topas Internal Meeting Summary</span>
+    <a href="#section-1">↑ Lên đầu & Supplier</a>
+  </footer>
+
+</body>
+</html>
